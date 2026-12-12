@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.dll
+*.pdb
+*.sqlite*
+*.bak
+*.log
+*.zip
+*.dwg
+*.dxf
+.env
+.vscode/
+.idea/
+dist/
+build/

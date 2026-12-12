@@ -1,0 +1,5 @@
+mcp==1.30.0
+numpy==2.5.4
+ezdxf==1.4.5
+Pillow==13.0.0
+pywin32==312
